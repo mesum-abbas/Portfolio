@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useScrollAnimation } from '../../hooks/useScrollAnimation';
-import { Briefcase, Calendar, MapPin, Award } from 'lucide-react';
+import { Briefcase, Calendar, Award } from 'lucide-react';
 import { portfolioData } from '../../data/portfolio';
 
 const Experience = () => {

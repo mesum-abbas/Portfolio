@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ChevronDown, Download, Mail, Github, Linkedin, Code } from 'lucide-react';
+import { ChevronDown, Mail, Github, Linkedin, Code } from 'lucide-react';
 import { portfolioData } from '../../data/portfolio';
 import ProfileImage from '../ProfileImage';
 
@@ -118,6 +118,11 @@ const Hero = () => {
         <div className="absolute inset-0 bg-[linear-gradient(rgba(59,130,246,0.1)_1px,transparent_1px),linear-gradient(90deg,rgba(59,130,246,0.1)_1px,transparent_1px)] bg-[size:50px_50px] dark:bg-[linear-gradient(rgba(59,130,246,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(59,130,246,0.05)_1px,transparent_1px)]" />
       </div>
 
+
+
+      {/* Glow Effect */}
+      <div className="absolute inset-0 bg-gradient-to-r from-primary-400/20 via-transparent to-secondary-400/20 blur-3xl pointer-events-none" />
+
       <div className="container-custom relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -191,7 +196,7 @@ const Hero = () => {
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => scrollToSection('projects')}
-                className="btn-outline flex items-center justify-center space-x-2 glass-effect hover-lift"
+                className="btn-primary flex items-center justify-center space-x-2 glass-effect neon-glow shimmer-effect"
               >
                 <Code size={20} className="animate-spin-slow" />
                 <span>View Projects</span>
@@ -237,7 +242,7 @@ const Hero = () => {
             className="flex justify-center lg:justify-end"
           >
             <ProfileImage 
-              imageSrc="/src/assets/profile.jpg" // You can change this path to your image
+              imageSrc="/src/assets/profile.jpg"
               altText={`${portfolioData.personalInfo.name} - Profile Picture`}
               size="xl"
             />

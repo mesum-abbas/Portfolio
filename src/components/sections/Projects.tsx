@@ -69,7 +69,7 @@ const Projects = () => {
         {/* Marquee Projects */}
         <div className="overflow-hidden whitespace-nowrap mb-8">
           <div className="inline-block marquee" style={{ minWidth: '200%', whiteSpace: 'nowrap' }}>
-            {portfolioData.projects.map((project, idx) => (
+            {portfolioData.projects.map((project) => (
               <span key={project.name} className="mx-8 text-xl font-bold text-secondary-600 dark:text-secondary-400 hover:text-primary-500 transition-colors duration-200 cursor-pointer">
                 {project.name}
               </span>

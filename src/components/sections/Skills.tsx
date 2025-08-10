@@ -76,7 +76,7 @@ const Skills = () => {
         {/* Marquee Skills */}
         <div className="overflow-hidden whitespace-nowrap mb-8">
           <div className="inline-block animate-gradient-x" style={{ animation: 'marquee 18s linear infinite' }}>
-            {portfolioData.skills.map((skill, idx) => (
+            {portfolioData.skills.map((skill) => (
               <span key={skill.name} className="mx-8 text-xl font-bold text-primary-600 dark:text-primary-400 hover:text-secondary-500 transition-colors duration-200 cursor-pointer">
                 {skill.name}
               </span>
@@ -120,7 +120,7 @@ const Skills = () => {
           animate={isVisible ? "visible" : "hidden"}
           className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
         >
-          {filteredSkills.map((skill, index) => (
+          {filteredSkills.map((skill) => (
             <motion.div
               key={skill.name}
               variants={itemVariants}

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { User } from 'lucide-react';
+import { Code } from 'lucide-react';
 
 interface ProfileImageProps {
   imageSrc?: string;
@@ -34,11 +34,11 @@ const ProfileImage = ({
         y: [0, -10, 0]
       }}
       transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-      className={`relative ${className}`}
+      className={`relative group cursor-pointer ${className}`}
     >
       {/* Main circular container with gradient border */}
-      <div className={`${sizeClasses[size]} rounded-full bg-gradient-to-br from-primary-500 via-secondary-500 to-accent-500 p-2 animate-gradient-xy`}>
-        <div className="w-full h-full rounded-full bg-white dark:bg-dark-900 flex items-center justify-center glass-effect overflow-hidden">
+      <div className={`${sizeClasses[size]} rounded-full bg-gradient-to-br from-primary-500 via-secondary-500 to-accent-500 p-2 animate-gradient-xy hover:shadow-2xl hover:shadow-primary-500/80 hover:shadow-secondary-500/60 hover:shadow-accent-500/70 hover:shadow-3xl hover:animate-pulse-slow transition-all duration-300 hover:scale-105`}>
+        <div className="w-full h-full rounded-full bg-white dark:bg-dark-900 flex items-center justify-center glass-effect overflow-hidden hover:bg-gradient-to-br hover:from-primary-100 hover:to-secondary-100 dark:hover:from-primary-800/40 dark:hover:to-secondary-800/40 transition-all duration-300">
           {imageSrc ? (
             // Display actual profile image
             <img 
@@ -61,7 +61,7 @@ const ProfileImage = ({
             }`}
           >
                          <div>
-               <User size={iconSizes[size]} className="text-primary-600 dark:text-primary-400 text-glow" />
+               <Code size={iconSizes[size]} className="text-primary-600 dark:text-primary-400 text-glow" />
              </div>
           </div>
         </div>
@@ -75,9 +75,9 @@ const ProfileImage = ({
           y: [0, -10, 0]
         }}
         transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-        className="absolute -top-4 -right-4 w-16 h-16 bg-gradient-to-r from-primary-400 to-secondary-400 rounded-full flex items-center justify-center glass-effect neon-glow"
+        className="absolute -top-4 -right-4 w-16 h-16 bg-gradient-to-r from-primary-400 to-secondary-400 rounded-full flex items-center justify-center glass-effect neon-glow group-hover:shadow-2xl group-hover:shadow-primary-400/90 group-hover:shadow-secondary-400/80 group-hover:scale-125 group-hover:brightness-125 transition-all duration-300"
       >
-        <User size={24} className="text-white animate-pulse-slow" />
+        <Code size={24} className="text-white animate-pulse-slow" />
       </motion.div>
       
       <motion.div
@@ -87,9 +87,9 @@ const ProfileImage = ({
           y: [0, 10, 0]
         }}
         transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
-        className="absolute -bottom-4 -left-4 w-12 h-12 bg-gradient-to-r from-secondary-400 to-accent-400 rounded-full flex items-center justify-center glass-effect neon-glow"
+        className="absolute -bottom-4 -left-4 w-12 h-12 bg-gradient-to-r from-secondary-400 to-accent-400 rounded-full flex items-center justify-center glass-effect neon-glow group-hover:shadow-2xl group-hover:shadow-secondary-400/90 group-hover:shadow-accent-400/80 group-hover:scale-125 group-hover:brightness-125 transition-all duration-300"
       >
-        <User size={20} className="text-white animate-pulse-slow" />
+        <Code size={20} className="text-white animate-pulse-slow" />
       </motion.div>
       
       {/* Additional floating particles */}
