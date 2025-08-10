@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200 dark:border-dark-700;
+  }
+  
+  body {
+    @apply bg-white dark:bg-dark-900 text-gray-900 dark:text-gray-100 font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+  
+  html, body {
+    overflow-x: hidden;
+  }
+  
+  /* Smooth scrolling for all elements */
+  * {
+    scroll-behavior: smooth;
+  }
+  
+  /* Custom scrollbar - always visible and modern */
+  ::-webkit-scrollbar {
+    width: 14px;
+    background: #f1f5f9;
+  }
+  ::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #0ea5e9 40%, #d946ef 100%);
+    border-radius: 8px;
+    border: 3px solid #e2e8f0;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #0284c7 40%, #c026d3 100%);
+  }
+  /* For Firefox */
+  html {
+    scrollbar-width: auto;
+    scrollbar-color: #0ea5e9 #e2e8f0;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+  
+  .card {
+    @apply bg-white dark:bg-dark-800 rounded-xl shadow-lg dark:shadow-2xl border border-gray-200 dark:border-dark-700;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl dark:hover:shadow-2xl hover:-translate-y-1;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary-500 to-secondary-500 hover:from-primary-600 hover:to-secondary-600 text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 shadow-md;
+  }
+  
+  .btn-secondary {
+    @apply bg-gradient-to-r from-accent-500 to-warning-500 hover:from-accent-600 hover:to-warning-600 text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2 shadow-md;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-primary-500 text-primary-500 hover:bg-gradient-to-r hover:from-primary-500 hover:to-secondary-500 hover:text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-500 bg-clip-text text-transparent;
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-primary-50 via-secondary-50 to-accent-50 dark:from-dark-800 dark:via-dark-700 dark:to-dark-900;
+  }
+  
+  .gradient-border {
+    @apply bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-500 p-[1px];
+  }
+  
+  .gradient-card {
+    @apply bg-gradient-to-br from-white via-primary-50 to-secondary-50 dark:from-dark-800 dark:via-dark-700 dark:to-dark-900;
+  }
+  
+  /* Enhanced visual effects */
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/10 dark:bg-dark-800/50 border border-white/20 dark:border-dark-700/50;
+  }
+  
+  .neon-glow {
+    @apply shadow-lg shadow-primary-500/25 dark:shadow-primary-400/25;
+  }
+  
+  .shimmer-effect {
+    @apply relative overflow-hidden;
+  }
+  
+  .shimmer-effect::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full animate-shimmer;
+  }
+  
+  .floating-card {
+    @apply transform transition-all duration-500 hover:scale-105 hover:-translate-y-2 hover:shadow-2xl;
+  }
+  
+  .gradient-border-animated {
+    @apply relative bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-500 bg-size-200 animate-gradient-x;
+  }
+  
+  .text-glow {
+    @apply drop-shadow-lg;
+  }
+  
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  
+  .pulse-glow {
+    @apply animate-pulse-slow shadow-lg shadow-primary-500/30;
+  }
+  
+  .skill-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-gradient-to-r from-primary-100 to-secondary-100 dark:from-primary-900/30 dark:to-secondary-900/30 text-primary-800 dark:text-primary-200 border border-primary-200 dark:border-primary-800;
+  }
+  
+  .tech-badge {
+    @apply inline-flex items-center px-2 py-1 rounded-md text-xs font-medium bg-gradient-to-r from-accent-100 to-warning-100 dark:from-accent-900/30 dark:to-warning-900/30 text-accent-800 dark:text-accent-200;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+  
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+  
+  .animation-delay-800 {
+    animation-delay: 800ms;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee {
+  animation: marquee 18s linear infinite;
+}
+
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  20% { transform: translateY(-8px); }
+  40% { transform: translateY(0); }
+  60% { transform: translateY(8px); }
+  80% { transform: translateY(0); }
+}
+
+.wavy-text span {
+  display: inline-block;
+  animation: wave 1.2s infinite;
+}
+
+@keyframes bounce-text {
+  0%, 100% { transform: translateY(0); }
+  20% { transform: translateY(-10px); }
+  40% { transform: translateY(0); }
+  60% { transform: translateY(5px); }
+  80% { transform: translateY(0); }
+}
+
+.bounce-text {
+  display: inline-block;
+  animation: bounce-text 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+.shimmer-text {
+  background: linear-gradient(90deg, #fff, #e879f9 40%, #0ea5e9 60%, #fff);
+  background-size: 400px 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 2.5s linear infinite;
+}
+
+@keyframes pulse-text {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.pulse-text {
+  animation: pulse-text 1.5s infinite;
+}
